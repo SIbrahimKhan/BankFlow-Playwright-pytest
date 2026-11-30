@@ -19,3 +19,6 @@ playwright-report/
 # Allure
 allure-results/
 allure-report/
+
+# Screenshots
+screenshots/
