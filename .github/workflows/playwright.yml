@@ -23,7 +23,7 @@ jobs:
 
       - name: Install Python dependencies
         run: |
-          python -m pip Install --update pip
+          python -m pip install --update pip
           pip Install -r requirements.txt
 
       - name: Install Playwright Chromium
